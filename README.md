@@ -19,10 +19,10 @@ For everyday colorization, I recommend the base model or the GAN Color LoRA. Try
 
 ---
 
-### [AgmGPT-3](https://github.com/Adolfo-GM/AgmGPT-3)
-![AgmGPT-3 Banner](https://github.com/Adolfo-GM/AgmGPT-3/raw/main/assets/AgmGPT-3.png)
+### [AgmGPT-5](https://github.com/Adolfo-GM/AgmGPT-5)
+[![AgmGPT-5 banner](https://raw.githubusercontent.com/Adolfo-GM/AgmGPT-5/main/banner.png)](https://github.com/Adolfo-GM/AgmGPT-5)
 
-AgmGPT-3 represents the pinnacle of my custom architecture research. It is a 4.71M parameter model built on a full GPT architecture with numerous algorithmic improvements. It features a smart tokenizer and achieves state-of-the-art performance for its size class.
+I built AgmGPT-5 on [nanochat](https://github.com/karpathy/nanochat) and trained it on conversations from my own dataset and SmolTalk. The model has **39.8 million parameters** and a **1,024-token context window**. You can [run it locally](https://github.com/Adolfo-GM/AgmGPT-5#run) with the included weights and streaming chat interface.
 
 ---
 
@@ -30,8 +30,8 @@ AgmGPT-3 represents the pinnacle of my custom architecture research. It is a 4.7
 
 | Model | Architecture | Focus |
 | :--- | :--- | :--- |
+| [AgmGPT-5](https://github.com/Adolfo-GM/AgmGPT-5) | GPT | 39.8M parameters, multi-turn instruction tuning, and local streaming chat. |
 | AgmGPT-3.5 | GPT | 9M params, algorithmic and code improvements. (Coming Soon)|
-| [AgmGPT-3](https://github.com/Adolfo-GM/AgmGPT-3) | GPT | 4.71M params, optimized transformer architecture, and high coherence. |
 | [AggmGPT-2](https://github.com/Adolfo-GM/AggmGPT-2) | LLM Fine-tune | Exploration of fine-tuning foundational models. |
 | [AggmGPT-1.5](https://github.com/Adolfo-GM/AggmGPT-1.5) | Hybrid N-Gram | Scaling attention-like mechanisms over complex n-gram structures. |
 | [AggmGPT](https://github.com/Adolfo-GM/AggmGPT) | N-Gram | Initial research into mixing modern attention with statistical n-grams. |
